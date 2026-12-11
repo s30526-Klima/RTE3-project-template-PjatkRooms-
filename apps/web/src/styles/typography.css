@@ -2,9 +2,11 @@
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Jaro Variable", ui-sans-serif, system-ui, sans-serif;
 
-  /* Caption (12/16) */
+  /* Caption (12/16, Medium, 2%) */
   --text-caption: 0.75rem;
   --text-caption--line-height: 1.333;
+  --text-caption--font-weight: 500;
+  --text-caption--letter-spacing: 0.02em;
 
   /* Display (56/64, 40/48) */
   --text-display-l: 3.5rem;
@@ -33,15 +35,16 @@
   --text-body-s: 0.875rem;
   --text-body-s--line-height: 1.429;
 
-  /* Label (16/24, 14/20) */
+  /* Label (16/24, 14/20, Medium) */
   --text-label-m: 1rem;
   --text-label-m--line-height: 1.5;
+  --text-label-m--font-weight: 500;
 
   --text-label-s: 0.875rem;
   --text-label-s--line-height: 1.429;
+  --text-label-s--font-weight: 500;
 
   /* Button (22/28) */
   --text-button-l: 1.375rem;
   --text-button-l--line-height: 1.273;
 }
-
