@@ -8,6 +8,18 @@ const colors = [
   { name: 'text-muted', className: 'bg-text-muted' },
   { name: 'border', className: 'bg-border' },
   { name: 'danger', className: 'bg-danger' },
+  { name: 'success', className: 'bg-success' },
+  { name: 'info', className: 'bg-info' },
+  { name: 'surface-inset', className: 'bg-surface-inset' },
+  { name: 'surface-hover', className: 'bg-surface-hover' },
+  { name: 'surface-pressed', className: 'bg-surface-pressed' },
+  { name: 'border-subtle', className: 'bg-border-subtle' },
+  { name: 'glass-fill', className: 'bg-glass-fill' },
+  { name: 'border-glass', className: 'bg-border-glass' },
+  { name: 'accent-selected', className: 'bg-accent-selected' },
+  { name: 'on-accent', className: 'bg-on-accent' },
+  { name: 'text-disabled', className: 'bg-text-disabled' },
+  { name: 'focus-ring', className: 'bg-focus-ring' },
 ]
 
 const fonts = [
@@ -28,6 +40,13 @@ const texts = [
   { name: 'label-s', className: 'text-label-s' },
   { name: 'button-l', className: 'font-heading text-button-l' },
   { name: 'caption', className: 'text-caption' },
+]
+
+const shadows = [
+  { name: 'shadow-button-primary', className: 'shadow-button-primary' },
+  { name: 'shadow-accent-selected', className: 'shadow-accent-selected' },
+  { name: 'shadow-toggle-knob', className: 'shadow-toggle-knob' },
+  { name: 'shadow-menu', className: 'shadow-menu' },
 ]
 
 export function TokensGallery() {
@@ -65,6 +84,14 @@ export function TokensGallery() {
       <div className='flex flex-col gap-1'>
         <div className='size-24 rounded-card bg-surface shadow-card' />
         <span className='text-caption text-text-muted'>radius-card + shadow-card</span>
+      </div>
+      <div className='flex flex-wrap gap-6'>
+        {shadows.map((shadow) => (
+          <div key={shadow.name} className='flex flex-col gap-1'>
+            <div className={`size-24 rounded-card bg-surface ${shadow.className}`} />
+            <span className='text-caption text-text-muted'>{shadow.name}</span>
+          </div>
+        ))}
       </div>
       <div className='mx-auto w-full max-w-app rounded-card border border-dashed border-border p-4 text-caption text-text-muted'>
         container-app (max 80rem / 1280px)
