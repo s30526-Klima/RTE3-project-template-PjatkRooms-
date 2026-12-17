@@ -10,4 +10,17 @@
   --color-border: #d9dce5;
   --color-danger: #d93025;
   --color-success: #22c55e;
+
+  /* Tokeny z Figmy (tryb Light) dla komponentów z zadania 3.0 */
+  --color-surface-inset: rgb(15 15 18 / 0.04); /* color/surface/inset */
+  --color-surface-hover: rgb(15 15 18 / 0.06); /* color/surface/hover */
+  --color-surface-pressed: rgb(15 15 18 / 0.1); /* color/surface/pressed */
+  --color-border-subtle: rgb(15 15 18 / 0.1); /* color/border/subtle */
+  --color-glass-fill: rgb(255 255 255 / 0.6); /* color/glass/fill */
+  --color-border-glass: rgb(255 255 255 / 0.8); /* color/border/glass */
+  --color-accent-selected: #4843e7; /* color/accent/selected */
+  --color-on-accent: #ffffff; /* color/text/on-accent */
+  --color-text-disabled: rgb(15 15 18 / 0.38); /* color/text/disabled */
+  --color-focus-ring: #0f0f12; /* color/focus/ring */
+  --color-info: #4843e7; /* color/status/info */
 }
