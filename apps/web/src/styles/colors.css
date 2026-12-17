@@ -1,8 +1,8 @@
 /* Własne tokeny Tailwinda – np. `--color-primary` daje klasy bg-primary, text-primary itd. */
 @theme {
-  --color-primary: #2851f7;
-  --color-primary-hover: #1f40d1;
-  --color-on-primary: #ffffff;
+  --color-primary: #ff0507; /* color/brand/primary */
+  --color-primary-hover: #e00406;
+  --color-on-primary: #000000; /* color/text/on-brand */
   --color-background: #f5f6fa;
   --color-surface: #ffffff;
   --color-text: #1b1d24;
